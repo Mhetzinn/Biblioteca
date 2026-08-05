@@ -1,0 +1,5 @@
+package Livros.Domain;
+
+public enum Gener {
+    FICCAO, TECNOLOGIA, HISTORIA, BIOGRAFIA, CIENCIA, FILOSOFIA, NEGOCIOS, ARTE
+}
