@@ -12,7 +12,7 @@ public class Livro {
     Status status;
     String isbn;
 
-    Livro(String nome, String autor, double preco, Gener genero, int anoPub, String isbn){
+    public Livro(String nome, String autor, double preco, Gener genero, int anoPub, String isbn){
         this.nome = nome;
         this.autor = autor;
         this.preco = preco;
